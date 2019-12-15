@@ -1,1 +1,1 @@
-Welcome to the ws-platform wiki!
+This page will contain a list of standards used across the projects
